@@ -35,6 +35,8 @@ D4 Timers affiche les comptes à rebours des évènements de Diablo IV et te pr�
 • 12 langues : français, anglais, allemand, espagnol, italien, portugais, polonais, russe, turc, japonais, coréen, chinois.
 • Bannières d'en-tête au choix, aux couleurs des classes.
 
+Tu joues sur PC ? La version Windows, D4Overlay, est gratuite elle aussi : elle affiche les mêmes timers en overlay par-dessus le jeu, sans devoir prendre ton téléphone. → github.com/Chaskha/D4Overlay
+
 Sans compte, sans publicité, sans traceur : tes réglages restent sur ton téléphone.
 
 Horaires fournis par helltides.com.
@@ -70,6 +72,8 @@ D4 Timers shows countdowns for Diablo IV events and alerts you before they start
 • Works offline: last known schedule, then calculated from the game's cadences.
 • 12 languages: English, French, German, Spanish, Italian, Portuguese, Polish, Russian, Turkish, Japanese, Korean, Chinese.
 • Choice of header banners in class colours.
+
+Playing on PC? The Windows version, D4Overlay, is free too: it shows the same timers as an in-game overlay, no need to pick up your phone. → github.com/Chaskha/D4Overlay
 
 No account, no ads, no trackers: your settings stay on your phone.
 
