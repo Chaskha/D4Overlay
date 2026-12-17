@@ -4,7 +4,7 @@ local.properties
 .idea/
 *.iml
 .kotlin/
-captures/
+/captures/
 *.apk
 *.aab
 *.jks
