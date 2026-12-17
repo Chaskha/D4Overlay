@@ -3,12 +3,14 @@
 Textes à copier dans la Play Console (*Développer la présence sur le Store → Fiche principale*).
 Limites de Google : nom 30 caractères, description courte 80, description complète 4000.
 
-Visuels : `play/visuels/` (icône 512 × 512, image de présentation 1024 × 500).
-Captures : `play/captures/<langue>/` (fr pour l’instant).
+Visuels : `play/visuels/` (icône 512 × 512, image de présentation 1024 × 500 : `presentation-1024x500.png` en français, `presentation-1024x500-en.png` en anglais).
+Captures : `play/captures/<langue>/` (`en` et `fr`).
+
+**Langue par défaut de la fiche : anglais (en-US).** Google montre la langue par défaut à tous ceux dont la langue n’a pas de traduction ; le français est ajouté comme traduction (*Gérer les traductions*).
 
 ---
 
-## Français (langue par défaut)
+## Français (traduction)
 
 **Nom de l'application**
 
@@ -46,7 +48,7 @@ D4 Timers est un outil non officiel, réalisé par un fan. Il n'est ni affilié 
 
 ---
 
-## English
+## English (langue par défaut)
 
 **App name**
 
