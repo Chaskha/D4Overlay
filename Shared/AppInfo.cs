@@ -4,7 +4,7 @@ namespace D4Overlay.Shared;
 public static class AppInfo
 {
     public const string Version = "1.0.0";
-    public const string ContactEmail = "chasha_claude@gmail.com";
+    public const string ContactEmail = "chasha.claude@gmail.com";
     public const string DonateUrl = "https://paypal.me/ArnaudHuet345";
     public const string DataSourceName = "helltides.com";
     public const string DataSourceUrl = "https://helltides.com";

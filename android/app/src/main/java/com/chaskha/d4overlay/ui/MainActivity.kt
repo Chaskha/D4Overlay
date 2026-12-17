@@ -203,11 +203,13 @@ class MainActivity : ComponentActivity() {
         var confirmDefaults by remember { mutableStateOf(false) }
 
         Scaffold(containerColor = MaterialTheme.colorScheme.background) { insets ->
+            // La liste commence SOUS la barre d'état (heure, batterie) : en défilant, le texte
+            // disparaît sous le fond au lieu de passer derrière les icônes (écran plein, Android 15+).
             LazyColumn(
-                Modifier.fillMaxSize(),
+                Modifier.fillMaxSize().padding(top = insets.calculateTopPadding()),
                 contentPadding = PaddingValues(
                     start = 16.dp, end = 16.dp,
-                    top = insets.calculateTopPadding() + 12.dp,
+                    top = 12.dp,
                     bottom = insets.calculateBottomPadding() + 24.dp,
                 ),
                 verticalArrangement = Arrangement.spacedBy(12.dp),
@@ -338,7 +340,7 @@ class MainActivity : ComponentActivity() {
 
     private companion object {
         // Mêmes valeurs que Shared/AppInfo.cs.
-        const val CONTACT_EMAIL = "chasha_claude@gmail.com"
+        const val CONTACT_EMAIL = "chasha.claude@gmail.com"
         const val DONATE_URL = "https://paypal.me/ArnaudHuet345"
 
         val d4Colors = darkColorScheme(

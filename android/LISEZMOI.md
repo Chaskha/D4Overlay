@@ -3,7 +3,7 @@
 Application compagnon Android : les trois comptes à rebours (World Boss, Legion, Helltide) sous une barre de titre « Diablo IV Events », et des **alertes par notification + son** X minutes avant chaque évènement, même quand l'appli est fermée.
 Diablo IV ne tourne pas sur téléphone : il n'y a donc pas d'overlay par-dessus le jeu.
 
-Kotlin + Jetpack Compose, Android 8.0 (API 26) minimum, cible Android 15 (API 35).
+Kotlin + Jetpack Compose, Android 8.0 (API 26) minimum, cible Android 16 (API 36, exigée par le Play Store depuis le 31 août 2026).
 
 ---
 
@@ -120,4 +120,5 @@ android/app/src/main/java/com/chaskha/d4overlay/
 - Le projet **n'a jamais été compilé** : il a été écrit sans SDK Android. Les erreurs de la première synchronisation Gradle / compilation sont à renvoyer à Claude telles quelles.
 - Passage de la vérification Cloudflare par le WebView : à confirmer sur un vrai téléphone.
 - Icône : celle d'Arnaud (crâne et sablier) en version mobile, sans anneau ni étoiles, motif à 90 % pour rester dans la zone visible des découpes Android. Fichiers : `res/mipmap-xxxhdpi/ic_launcher_foreground.png` (432×432, fond `#4D101F`), `ic_launcher_monochrome.png` (icônes teintées d'Android 13+), `res/drawable/ic_notification.xml` (sablier blanc de la barre d'état).
-- Pas de publication Play Store pour l'instant (APK signé sur GitHub). Avant le Play Store : nom et icône sans la marque Diablo, cible Android à remonter, test fermé de 14 jours.
+- Pas de publication Play Store pour l'instant (APK signé sur GitHub). Avant le Play Store : bannières et captures sans la marque Diablo, test fermé de 14 jours. Cible Android 16 : faite en 1.0.4 (vérifiée sur l'émulateur Android 16).
+- Ligne de commande : Gradle 8.14 ne démarre pas avec le JDK 25 livré avec Android Studio ; utiliser un JDK 17 ou 21 (`JAVA_HOME=~/.jdks/jbr-21.0.11`).
