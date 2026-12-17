@@ -1,4 +1,4 @@
-package com.chaskha.d4overlay.alerts
+package com.chaskha.d4timers.alerts
 
 import android.Manifest
 import android.app.NotificationChannel
@@ -12,11 +12,11 @@ import android.os.Build
 import androidx.core.app.NotificationCompat
 import androidx.core.app.NotificationManagerCompat
 import androidx.core.content.ContextCompat
-import com.chaskha.d4overlay.R
-import com.chaskha.d4overlay.data.AlertTrigger
-import com.chaskha.d4overlay.i18n.Loc
-import com.chaskha.d4overlay.ui.MainActivity
-import com.chaskha.d4overlay.ui.formatClock
+import com.chaskha.d4timers.R
+import com.chaskha.d4timers.data.AlertTrigger
+import com.chaskha.d4timers.i18n.Loc
+import com.chaskha.d4timers.ui.MainActivity
+import com.chaskha.d4timers.ui.formatClock
 
 object Notifications {
     /** Canal sans son : l'appli joue elle-même le son du palier, avec son volume. */

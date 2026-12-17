@@ -1,11 +1,11 @@
-package com.chaskha.d4overlay.alerts
+package com.chaskha.d4timers.alerts
 
 import android.content.BroadcastReceiver
 import android.content.Context
 import android.content.Intent
 import android.widget.Toast
 import androidx.core.app.NotificationManagerCompat
-import com.chaskha.d4overlay.i18n.Loc
+import com.chaskha.d4timers.i18n.Loc
 
 /**
  * Bouton « Couper les alertes » d'une notification : coupe l'interrupteur général sans ouvrir l'appli,

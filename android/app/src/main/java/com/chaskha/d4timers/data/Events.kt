@@ -1,4 +1,4 @@
-package com.chaskha.d4overlay.data
+package com.chaskha.d4timers.data
 
 /**
  * Les trois évènements suivis, comme dans la version Windows (OverlayForm.TrackedEvent).

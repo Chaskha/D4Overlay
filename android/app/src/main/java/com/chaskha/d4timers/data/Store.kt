@@ -1,4 +1,4 @@
-package com.chaskha.d4overlay.data
+package com.chaskha.d4timers.data
 
 import android.content.Context
 import java.io.File
@@ -8,7 +8,7 @@ import java.io.File
  * alerts.json (même format que sur Windows), schedule.json (dernière réponse de l'API), et quelques préférences.
  */
 object Store {
-    private const val PREFS = "d4overlay"
+    private const val PREFS = "d4timers"
     private const val KEY_LANGUAGE = "language"
     private const val KEY_BANNER = "banner"
     private const val KEY_LAST_HANDLED = "alerts.lastHandledMs"

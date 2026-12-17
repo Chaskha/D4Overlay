@@ -7,6 +7,7 @@
 | Question | Réponse |
 |---|---|
 | Nom | D4 Timers |
+| Identifiant (définitif) | com.chaskha.d4timers (jusqu'à la 1.0.3 sur GitHub : com.chaskha.d4overlay) |
 | Langue par défaut | Français (France) – fr-FR |
 | Application ou jeu | Application |
 | Sans frais ou payante | Sans frais (définitif : une app gratuite ne peut plus devenir payante) |

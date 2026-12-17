@@ -1,8 +1,8 @@
-package com.chaskha.d4overlay.ui
+package com.chaskha.d4timers.ui
 
-import com.chaskha.d4overlay.data.EventKind
-import com.chaskha.d4overlay.data.Spawn
-import com.chaskha.d4overlay.i18n.Loc
+import com.chaskha.d4timers.data.EventKind
+import com.chaskha.d4timers.data.Spawn
+import com.chaskha.d4timers.i18n.Loc
 import java.time.Instant
 import java.time.ZoneId
 import java.time.format.DateTimeFormatter

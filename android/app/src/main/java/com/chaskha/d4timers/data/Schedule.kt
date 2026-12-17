@@ -1,4 +1,4 @@
-package com.chaskha.d4overlay.data
+package com.chaskha.d4timers.data
 
 /**
  * Planning complet : apparitions de l'API (si on en a) prolongées par la cadence de repli.

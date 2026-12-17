@@ -1,4 +1,4 @@
-package com.chaskha.d4overlay.alerts
+package com.chaskha.d4timers.alerts
 
 import android.content.Context
 import androidx.work.Constraints
@@ -8,7 +8,7 @@ import androidx.work.NetworkType
 import androidx.work.PeriodicWorkRequestBuilder
 import androidx.work.WorkManager
 import androidx.work.WorkerParameters
-import com.chaskha.d4overlay.data.ScheduleRepository
+import com.chaskha.d4timers.data.ScheduleRepository
 import java.util.concurrent.TimeUnit
 
 /**

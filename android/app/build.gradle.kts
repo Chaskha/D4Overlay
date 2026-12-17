@@ -22,11 +22,11 @@ val copySharedAssets by tasks.registering(Sync::class) {
 }
 
 android {
-    namespace = "com.chaskha.d4overlay"
+    namespace = "com.chaskha.d4timers"
     compileSdk = 36
 
     defaultConfig {
-        applicationId = "com.chaskha.d4overlay"
+        applicationId = "com.chaskha.d4timers"
         minSdk = 26
         targetSdk = 36
         versionCode = 5

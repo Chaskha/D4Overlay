@@ -1,4 +1,4 @@
-package com.chaskha.d4overlay.ui
+package com.chaskha.d4timers.ui
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -31,11 +31,11 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
-import com.chaskha.d4overlay.data.AlertLevel
-import com.chaskha.d4overlay.data.EventAlertConfig
-import com.chaskha.d4overlay.data.EventKind
-import com.chaskha.d4overlay.data.Schedule
-import com.chaskha.d4overlay.i18n.Loc
+import com.chaskha.d4timers.data.AlertLevel
+import com.chaskha.d4timers.data.EventAlertConfig
+import com.chaskha.d4timers.data.EventKind
+import com.chaskha.d4timers.data.Schedule
+import com.chaskha.d4timers.i18n.Loc
 
 private const val MAX_MINUTES = 120
 

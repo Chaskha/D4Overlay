@@ -1,8 +1,8 @@
-package com.chaskha.d4overlay.i18n
+package com.chaskha.d4timers.i18n
 
 import android.content.Context
-import com.chaskha.d4overlay.data.EventKind
-import com.chaskha.d4overlay.data.Store
+import com.chaskha.d4timers.data.EventKind
+import com.chaskha.d4timers.data.Store
 import org.json.JSONObject
 import java.util.Locale
 

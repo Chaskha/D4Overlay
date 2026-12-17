@@ -1,4 +1,4 @@
-package com.chaskha.d4overlay.data
+package com.chaskha.d4timers.data
 
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNotNull

@@ -1,4 +1,4 @@
-package com.chaskha.d4overlay.ui
+package com.chaskha.d4timers.ui
 
 import android.content.Context
 import android.graphics.BitmapFactory

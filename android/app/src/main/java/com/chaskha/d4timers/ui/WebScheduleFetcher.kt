@@ -1,4 +1,4 @@
-package com.chaskha.d4overlay.ui
+package com.chaskha.d4timers.ui
 
 import android.annotation.SuppressLint
 import android.app.Activity
@@ -8,8 +8,8 @@ import android.webkit.JavascriptInterface
 import android.webkit.WebView
 import android.webkit.WebViewClient
 import android.widget.FrameLayout
-import com.chaskha.d4overlay.data.ScheduleParser
-import com.chaskha.d4overlay.data.ScheduleRepository
+import com.chaskha.d4timers.data.ScheduleParser
+import com.chaskha.d4timers.data.ScheduleRepository
 import kotlinx.coroutines.CompletableDeferred
 import kotlinx.coroutines.withTimeoutOrNull
 

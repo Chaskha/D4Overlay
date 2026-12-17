@@ -1,4 +1,4 @@
-package com.chaskha.d4overlay.data
+package com.chaskha.d4timers.data
 
 /** Une alerte à déclencher : le palier [level] de l'apparition [spawn], à l'instant [atMs]. */
 data class AlertTrigger(val spawn: Spawn, val level: AlertLevel) {

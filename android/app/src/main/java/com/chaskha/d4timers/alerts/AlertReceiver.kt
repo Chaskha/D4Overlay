@@ -1,13 +1,13 @@
-package com.chaskha.d4overlay.alerts
+package com.chaskha.d4timers.alerts
 
 import android.content.BroadcastReceiver
 import android.content.Context
 import android.content.Intent
 import android.util.Log
-import com.chaskha.d4overlay.data.AlertPlanner
-import com.chaskha.d4overlay.data.AlertTrigger
-import com.chaskha.d4overlay.data.ScheduleRepository
-import com.chaskha.d4overlay.data.Store
+import com.chaskha.d4timers.data.AlertPlanner
+import com.chaskha.d4timers.data.AlertTrigger
+import com.chaskha.d4timers.data.ScheduleRepository
+import com.chaskha.d4timers.data.Store
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob

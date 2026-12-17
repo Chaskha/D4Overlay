@@ -212,7 +212,8 @@ Correctif de l'API ; configurateur à onglets ; alertes par palier ; cadres avec
 
 ### Android (détails : `android/LISEZMOI.md`)
 - **Version 1.0.1 validée par Arnaud sur Samsung S20** : timers, alertes par notification appli fermée (une seule alarme exacte), timers masqués qui sonnent quand même, repli WebView pour l'API (Cloudflare bloque l'appel direct), respect de « Ne pas déranger », bannières de classe, sons des alertes simultanées joués à la suite.
-- Distribution : **APK signé sur GitHub Releases** (la clé de signature et son mot de passe restent chez Arnaud, jamais dans le dépôt). Play Store envisagé plus tard.
+- Identifiant : **com.chaskha.d4timers** depuis la 1.0.4 (com.chaskha.d4overlay jusqu'à la 1.0.3 : une autre app pour Android, à désinstaller). Préparation du Play Store : `android/play/`.
+- Distribution : **APK signé sur GitHub Releases** (la clé de signature et son mot de passe restent chez Arnaud, jamais dans le dépôt). Play Store en préparation (test fermé).
 - Limite connue : appli fermée, l'actualisation en arrière-plan passe par HTTP direct, bloqué par Cloudflare ; l'appli vit alors sur le cache puis la cadence. Contact pris avec helltides.com.
 
 ### Livré, en attente de test d'Arnaud

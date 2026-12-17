@@ -13,5 +13,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "D4OverlayMobile"
+rootProject.name = "D4Timers"
 include(":app")

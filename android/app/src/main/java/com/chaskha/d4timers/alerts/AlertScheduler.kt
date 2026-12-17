@@ -1,13 +1,13 @@
-package com.chaskha.d4overlay.alerts
+package com.chaskha.d4timers.alerts
 
 import android.app.AlarmManager
 import android.app.PendingIntent
 import android.content.Context
 import android.content.Intent
 import android.os.Build
-import com.chaskha.d4overlay.data.AlertPlanner
-import com.chaskha.d4overlay.data.ScheduleRepository
-import com.chaskha.d4overlay.data.Store
+import com.chaskha.d4timers.data.AlertPlanner
+import com.chaskha.d4timers.data.ScheduleRepository
+import com.chaskha.d4timers.data.Store
 
 /**
  * Programme UNE alarme système : la prochaine alerte. AlertReceiver la joue puis rappelle [reschedule].

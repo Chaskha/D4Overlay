@@ -1,4 +1,4 @@
-package com.chaskha.d4overlay.alerts
+package com.chaskha.d4timers.alerts
 
 import android.content.BroadcastReceiver
 import android.content.Context

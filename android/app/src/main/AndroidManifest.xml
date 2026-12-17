@@ -14,7 +14,7 @@
         android:roundIcon="@mipmap/ic_launcher"
         android:label="D4 Timers"
         android:supportsRtl="true"
-        android:theme="@style/Theme.D4Overlay">
+        android:theme="@style/Theme.D4Timers">
 
         <activity
             android:name=".ui.MainActivity"

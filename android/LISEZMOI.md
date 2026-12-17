@@ -60,7 +60,7 @@ Ajouter une bannière : déposer un PNG à fond transparent de ~1200 px de large
 ## Architecture
 
 ```
-android/app/src/main/java/com/chaskha/d4overlay/
+android/app/src/main/java/com/chaskha/d4timers/
 ├─ D4App.kt                   démarrage : langue, canal de notification, actualisation périodique
 ├─ data/
 │  ├─ Events.kt               les 3 évènements (clés API, fenêtre active, couleur, position dans le cadre)

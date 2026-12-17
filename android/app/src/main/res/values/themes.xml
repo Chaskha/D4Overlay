@@ -3,7 +3,7 @@
     <color name="d4_background">#FF121014</color>
     <color name="d4_icon_bg">#FF4D101F</color>
 
-    <style name="Theme.D4Overlay" parent="android:Theme.Material.NoActionBar">
+    <style name="Theme.D4Timers" parent="android:Theme.Material.NoActionBar">
         <item name="android:windowBackground">@color/d4_background</item>
         <item name="android:statusBarColor">@color/d4_background</item>
         <item name="android:navigationBarColor">@color/d4_background</item>
